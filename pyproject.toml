@@ -1,0 +1,11 @@
+[project]
+name = "multi-tenant-agent-gateway"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard]>=0.170.8",
+    "psycopg[binary]>=3.3.11",
+    "pydantic-settings>=2.16.4",
+    "redis>=8.2.1",
+    "sqlalchemy>=2.1.10",
+]
